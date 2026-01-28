@@ -1,0 +1,182 @@
+{
+    "item_0": {
+        "key": "ljuta-krilca-500g",
+        "name": "Ljuta krilca 500g",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/f0c62388-63f9-11ed-9031-a29e4806fd58_3._sofronije_krilca_ljuta__1_.jpeg",
+        "desc": ""
+    },
+    "item_1": {
+        "key": "klasik-krilca-500g",
+        "name": "Klasik krilca 500g",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/aa3f47a8-63fb-11ed-9197-32ab2ac4241e_1._sofronije_klasik_krilca__1___1_.jpeg",
+        "desc": ""
+    },
+    "item_2": {
+        "key": "pileci-susam-komadi",
+        "name": "Pileći susam komadi",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/727d4b4e-63fb-11ed-b67e-26a5cef0a5bd_8._sofronije_susam__tapi_i__1_.jpeg",
+        "desc": ""
+    },
+    "item_3": {
+        "key": "pileci-kornfleks-komadi",
+        "name": "Pileći kornfleks komadi",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/5f3276a8-63fc-11ed-9bb3-bea2a7814e3b_7._sofronije_kornflex__tapi_i__1_.jpeg",
+        "desc": ""
+    },
+    "item_4": {
+        "key": "ljuta-krilca-300g",
+        "name": "Ljuta krilca 300g",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/047c5d12-63fe-11ed-bada-6e244ea6d89d_3._sofronije_krilca_ljuta__1_.jpeg",
+        "desc": ""
+    },
+    "item_5": {
+        "key": "pohovana-piletina",
+        "name": "Pohovana piletina",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/40957ec8-6a5c-11ed-a56f-bee237fad5bc_a42ff97c_6408_11ed_8a83_be285e7ac8ba_15._sofronije_sendvi___1_.jpeg",
+        "desc": ""
+    },
+    "item_6": {
+        "key": "pohovani-pileci-komadici",
+        "name": "Pohovani pileći komadići",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/91d5b402-63fd-11ed-9a75-6e244ea6d89d_11._sofronije_pohovani_pileci_stapici__1_.jpeg",
+        "desc": ""
+    },
+    "item_7": {
+        "key": "klasik-krilca-300g",
+        "name": "Klasik krilca 300g",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/d9b16e74-63fd-11ed-ae24-ba5071e18f54_1._sofronije_klasik_krilca__1___1_.jpeg",
+        "desc": ""
+    },
+    "item_8": {
+        "key": "punjena-pohovana-piletina",
+        "name": "Punjena pohovana piletina",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/5f675ab0-6a5c-11ed-a261-1a412e2444aa_gurmanski_sendvi_.jpeg",
+        "desc": ""
+    },
+    "item_9": {
+        "key": "pileci-kikiriki-komad",
+        "name": "Pileći kikiriki komad",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/e03fc3ce-63fa-11ed-a83a-3eb2f3dc066f_6._sofronije_kikiriki__tapi_i__1_.jpeg",
+        "desc": ""
+    },
+    "item_10": {
+        "key": "nuggets",
+        "name": "Nuggets",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/1d376bae-63fd-11ed-83dd-bea2a7814e3b_5._sofronije_nuggets__1_.jpeg",
+        "desc": ""
+    },
+    "item_11": {
+        "key": "pasta-salata-sa-piletinom-i-povrcem",
+        "name": "Pasta salata sa piletinom i povrćem",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/7b269d1e-63ff-11ed-979c-3e37bdd289ef_19._sofronije_pasta_salata__1_.jpeg",
+        "desc": ""
+    },
+    "item_12": {
+        "key": "ljuta-krilca-500g",
+        "name": "Ljuta krilca 500g",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/f0c62388-63f9-11ed-9031-a29e4806fd58_3._sofronije_krilca_ljuta__1_.jpeg",
+        "desc": ""
+    },
+    "item_13": {
+        "key": "pileci-kikiriki-komad",
+        "name": "Pileći kikiriki komad",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/e03fc3ce-63fa-11ed-a83a-3eb2f3dc066f_6._sofronije_kikiriki__tapi_i__1_.jpeg",
+        "desc": ""
+    },
+    "item_14": {
+        "key": "pileci-susam-komadi",
+        "name": "Pileći susam komadi",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/727d4b4e-63fb-11ed-b67e-26a5cef0a5bd_8._sofronije_susam__tapi_i__1_.jpeg",
+        "desc": ""
+    },
+    "item_15": {
+        "key": "klasik-krilca-500g",
+        "name": "Klasik krilca 500g",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/aa3f47a8-63fb-11ed-9197-32ab2ac4241e_1._sofronije_klasik_krilca__1___1_.jpeg",
+        "desc": ""
+    },
+    "item_16": {
+        "key": "pohovana-krilca",
+        "name": "Pohovana krilca",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/f39df020-63fb-11ed-9129-32ab2ac4241e_9._sofronije_pohovana_krilca__1_.jpeg",
+        "desc": ""
+    },
+    "item_17": {
+        "key": "pileci-kornfleks-komadi",
+        "name": "Pileći kornfleks komadi",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/5f3276a8-63fc-11ed-9bb3-bea2a7814e3b_7._sofronije_kornflex__tapi_i__1_.jpeg",
+        "desc": ""
+    },
+    "item_18": {
+        "key": "nuggets",
+        "name": "Nuggets",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/1d376bae-63fd-11ed-83dd-bea2a7814e3b_5._sofronije_nuggets__1_.jpeg",
+        "desc": ""
+    },
+    "item_19": {
+        "key": "pohovani-pileci-komadici",
+        "name": "Pohovani pileći komadići",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/91d5b402-63fd-11ed-9a75-6e244ea6d89d_11._sofronije_pohovani_pileci_stapici__1_.jpeg",
+        "desc": ""
+    },
+    "item_20": {
+        "key": "klasik-krilca-300g",
+        "name": "Klasik krilca 300g",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/d9b16e74-63fd-11ed-ae24-ba5071e18f54_1._sofronije_klasik_krilca__1___1_.jpeg",
+        "desc": ""
+    },
+    "item_21": {
+        "key": "ljuta-krilca-300g",
+        "name": "Ljuta krilca 300g",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/047c5d12-63fe-11ed-bada-6e244ea6d89d_3._sofronije_krilca_ljuta__1_.jpeg",
+        "desc": ""
+    },
+    "item_22": {
+        "key": "sofronije-salata",
+        "name": "Sofronije salata",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/e30beb42-63fe-11ed-871e-d213633f762d_20._sofronije_salata__1_.jpeg",
+        "desc": ""
+    },
+    "item_23": {
+        "key": "pasta-salata-sa-piletinom-i-povrcem",
+        "name": "Pasta salata sa piletinom i povrćem",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/7b269d1e-63ff-11ed-979c-3e37bdd289ef_19._sofronije_pasta_salata__1_.jpeg",
+        "desc": ""
+    },
+    "item_24": {
+        "key": "punjena-pohovana-piletina",
+        "name": "Punjena pohovana piletina",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/5f675ab0-6a5c-11ed-a261-1a412e2444aa_gurmanski_sendvi_.jpeg",
+        "desc": ""
+    },
+    "item_25": {
+        "key": "punjena-pljeskavica",
+        "name": "Punjena pljeskavica",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/acf4b09c-6409-11ed-b082-6e542b2f0966_18._sofronije_punjena_pljeskavica__1_.jpeg",
+        "desc": ""
+    },
+    "item_26": {
+        "key": "pohovana-piletina",
+        "name": "Pohovana piletina",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/40957ec8-6a5c-11ed-a56f-bee237fad5bc_a42ff97c_6408_11ed_8a83_be285e7ac8ba_15._sofronije_sendvi___1_.jpeg",
+        "desc": ""
+    },
+    "item_27": {
+        "key": "pohovani-kolutici-luka",
+        "name": "Pohovani kolutići luka",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/906df45a-640a-11ed-b991-0a0ffcd9948d_14._sofronije_kolutici_luka__1_.jpeg",
+        "desc": ""
+    },
+    "item_28": {
+        "key": "krompir",
+        "name": "Krompir",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/d8837198-640a-11ed-b751-32bdc48706a8_12._sofronije_krompirici__1_.jpeg",
+        "desc": ""
+    },
+    "item_29": {
+        "key": "pomfrit",
+        "name": "Pomfrit",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6371fdb67260f47fe9c30f97/16e5c580-640b-11ed-bfd0-56d336fb2b89_13._sofronije_pomfrit__1_.jpeg",
+        "desc": ""
+    }
+}
